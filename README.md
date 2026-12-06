@@ -1,23 +1,17 @@
 # nicemo-site
 
-Public marketing site for **NiceMo LLC** — clinical AI for skilled nursing.
+Public site for **NiceMo**, an agentic engineering firm (legal name NICE MO LLC, Nevada, formation in progress).
 
-- **Production URL:** https://drmostrategists.biz (Azure Static Web Apps, free tier)
-- **Fallback URL:** https://white-cliff-07bd4bb10.7.azurestaticapps.net
-- **Owner:** Mo Gregory III · NiceMo LLC · Las Vegas, NV
+- **Live:** https://nicemollc.com (GitHub Pages, custom domain via `CNAME`)
+- **Deploy:** push to `main`; `.github/workflows/pages.yml` publishes the folder as-is.
+- **Build:** none. Static HTML, one stylesheet (`assets/site.css`), one small script (`assets/site.js`), self-hosted fonts in `assets/fonts/` with their licences. No third-party requests.
 
-## Architecture
+## Pages
 
-Single static HTML page. No build step. Pure HTML + inline CSS + minimal JS.
+`index.html` · `services.html` · `practice.html` (how we work and handle data) · `founder.html` · `giving.html` · `404.html`
 
-## Deploy
+## Rule for every edit
 
-Push to `main` triggers `.github/workflows/azure-static-web-apps.yml`, which uses the `AZURE_STATIC_WEB_APPS_API_TOKEN` repo secret to deploy via the official Azure action. No Azure CLI / Cloud Shell needed.
+Every claim on the site must trace to a verifiable source. Facility figures come from the public CMS Provider Data Catalog and are stated as outcomes during the founder's tenure, never as caused by software. No client names, no prices and no internal system names appear on the site.
 
-The deployment token was generated in Azure portal under the SWA resource `nicemo-llc-site` (resource group `nicemo-llc-site_group`, subscription `e8e37ab3-48e2-4e2a-8240-a46bf73a6333`).
-
-## Central tenet
-
-Every claim on the public site must trace to a verifiable source. The dashboard previews are labeled as illustrative mockups. The about-section stat boxes describe what NiceMo's clinical AI actually does (cite or refuse, audit trail) — not aspirational percentages.
-
-Last edit (v0.2.1, 2026-05-16 PM): added "Sample data" banner above dashboards section + replaced unverifiable "100% / 0 fabricated" stat boxes with "Cite / Audit" labels.
+Version 1.0.0 (2026-12-05): rebuilt around agentic engineering.
