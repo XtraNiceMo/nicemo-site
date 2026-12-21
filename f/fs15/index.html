@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Happy Holidays 2026</title>
-<meta name="description" content="Happy Holidays 2026 from the Gregory family, with a holiday trivia game.">
+<title>Merry Christmas from Tee and Mo</title>
+<meta name="description" content="Merry Christmas from Tee and Mo, with a holiday trivia game.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0A1433">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
@@ -34,6 +34,10 @@ h1 span{color:var(--silver);font-style:italic;font-weight:400}
 .msg{max-width:32rem;margin:16px auto 0;color:#E4E7EC}
 h2{font:600 1.6rem/1.2 var(--serif);margin:0 0 12px}
 section{padding:24px 0}
+.join{display:block;max-width:26rem;margin:24px auto 0;padding:18px 16px;border-radius:14px;background:var(--blue);color:var(--white);font:600 1.35rem/1.2 var(--sans);text-decoration:none}
+.join:hover{background:var(--blue-hi)}
+.join:focus-visible{outline:3px solid var(--white);outline-offset:3px}
+.wifi{color:var(--silver);margin:10px 0 0}
 figure{margin:0 0 20px}
 figure img{display:block;width:100%;height:auto;border-radius:12px;border:2px solid var(--silver);background:#E9E8E4}
 figcaption{color:var(--silver);font-size:.95rem;margin-top:8px;text-align:center}
@@ -70,9 +74,10 @@ footer a{color:var(--white)}
 <header>
   <div class="wrap">
     <p class="snow" aria-hidden="true">&#10052; &#10052; &#10052;</p>
-    <h1>Happy Holidays <span>2026</span></h1>
-    <p class="from">With love, from the Gregory family</p>
-    <p class="msg">Thank you for a year of laughs, meals and memories. Your coin was made just for you. Keep it close, and play a round of holiday trivia below.</p>
+    <h1>Merry Christmas <span>from Tee and Mo</span></h1>
+    <p class="msg">Thank you for a year of laughs, meals and memories. Your coin was made just for you. Keep it close, and come play.</p>
+    <a class="join" href="http://192.168.50.210/">Join the party game</a>
+    <p class="wifi">At the party? Get on the house Wi-Fi first, then tap the button.</p>
   </div>
 </header>
 
@@ -90,10 +95,10 @@ footer a{color:var(--white)}
   </section>
 
   <section aria-labelledby="game-h">
-    <h2 id="game-h">Holiday trivia</h2>
+    <h2 id="game-h">Play on your own</h2>
     <div class="card">
       <div id="start">
-        <p>Fifteen questions about Christmas, Kwanzaa, Hanukkah, New Year and winter traditions around the world. Tap an answer to see if you got it.</p>
+        <p>Nine questions about Christmas, Hanukkah, New Year and winter traditions around the world. Play this one from anywhere. Tap an answer to see if you got it.</p>
         <p class="muted" id="best-start"></p>
         <button class="primary" id="go" type="button">Start</button>
       </div>
@@ -126,18 +131,6 @@ footer a{color:var(--white)}
 (function(){
   "use strict";
   var QUESTIONS = [
-    {q:"Kwanzaa was first celebrated in which year?", a:"1966", w:["1950","1975","1984"],
-     f:"Kwanzaa was first celebrated in 1966, during the Black freedom movement in the United States."},
-    {q:"How many days does Kwanzaa last?", a:"Seven", w:["Five","Eight","Twelve"],
-     f:"Kwanzaa runs seven days, from December 26 to January 1, one day for each principle."},
-    {q:"Umoja, the first principle of Kwanzaa, means what?", a:"Unity", w:["Faith","Purpose","Creativity"],
-     f:"Umoja means unity: in the family, the community, the nation and the race."},
-    {q:"Which Kwanzaa principle means self-determination?", a:"Kujichagulia", w:["Ujima","Nia","Kuumba"],
-     f:"Kujichagulia, the second principle, means defining, naming and speaking for ourselves."},
-    {q:"The name Kwanzaa comes from a phrase in which language?", a:"Swahili", w:["Yoruba","Zulu","Amharic"],
-     f:"It comes from the Swahili \"matunda ya kwanza\", meaning \"first fruits\"."},
-    {q:"What colours are the seven candles on a Kwanzaa kinara?", a:"Black, red and green", w:["Blue and white","Gold, green and red","All white"],
-     f:"One black candle sits in the centre, with three red on one side and three green on the other."},
     {q:"Watch Night services on New Year's Eve trace back to December 31 of which year?", a:"1862", w:["1776","1900","1919"],
      f:"On December 31, 1862, Black Americans gathered to wait for the Emancipation Proclamation to take effect on January 1, 1863."},
     {q:"Which food is a Southern New Year's Day tradition for good luck?", a:"Black-eyed peas", w:["Pumpkin pie","Candy canes","Fruitcake"],
@@ -152,7 +145,7 @@ footer a{color:var(--white)}
      f:"Las Posadas runs nine nights, December 16 to 24, re-enacting Mary and Joseph's search for shelter."},
     {q:"How many nights does Hanukkah last?", a:"Eight", w:["Three","Seven","Ten"],
      f:"Hanukkah lasts eight nights, recalling the oil that burned for eight days in the Temple."},
-    {q:"On a Hanukkah menorah, the helper candle used to light the others is called what?", a:"The shamash", w:["The kinara","The dreidel","The challah"],
+    {q:"On a Hanukkah menorah, the helper candle used to light the others is called what?", a:"The shamash", w:["The candelabra","The dreidel","The challah"],
      f:"The shamash, the helper candle, lights the other eight and usually sits higher or apart."},
     {q:"In the Northern Hemisphere, the winter solstice in December is the...", a:"Shortest day of the year", w:["Longest day of the year","First day of spring","Day with no sunrise anywhere"],
      f:"The December solstice, around December 21, brings the fewest hours of daylight in the north."}
