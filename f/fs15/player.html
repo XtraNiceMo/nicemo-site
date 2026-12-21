@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="referrer" content="strict-origin-when-cross-origin"><title>Music</title><style>html,body,#yt{margin:0;width:100%;height:100%;background:#000;overflow:hidden}</style></head><body><div id="yt"></div><script>
+var P=null,ready=false,H=/^http:\/\/(192\.168\.\d+\.\d+|127\.0\.0\.1:\d+)$/;
+function up(m){parent.postMessage(m,"*")}
+var s=document.createElement("script");s.src="https://www.youtube.com/iframe_api";document.body.appendChild(s);
+function onYouTubeIframeAPIReady(){var id=(location.hash.match(/^#([\w-]{11})$/)||[])[1];if(!id)return;
+  P=new YT.Player("yt",{videoId:id,playerVars:{autoplay:1,playsinline:1,rel:0,origin:location.origin},events:{onReady:function(){ready=true;up({k:"ready"})},onStateChange:function(e){up({k:"state",v:e.data})},onError:function(e){up({k:"error",v:e.data})}}})}
+window.addEventListener("message",function(e){var m=e.data||{};if(!H.test(e.origin)||!ready)return;
+  if(m.k==="load"&&/^[\w-]{11}$/.test(m.v))P.loadVideoById(m.v);if(m.k==="play"){P.unMute();P.playVideo()}if(m.k==="pause")P.pauseVideo();if(m.k==="vol")P.setVolume(+m.v||0)});
+</script></body></html>
